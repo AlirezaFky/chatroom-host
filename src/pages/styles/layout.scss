@@ -1,0 +1,102 @@
+*, *::before, *::after
+{
+    font-family: Helvetica;
+    color: white;
+}
+
+body
+{
+    background-color: rgb(44, 44, 44);
+    margin: 0px;
+    padding: 0px;
+}
+
+.layout-menu
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(75, 75, 75);
+    border-bottom: 1px solid gray;
+    padding: 5px;
+
+}
+
+.layout-menu > div
+{
+    display: flex;
+    align-items: center;
+}
+
+.layout-menu-right
+{
+    justify-content: flex-end;
+}
+
+.btn1
+{
+    background-color: transparent;
+    border: 1px transparent;
+    padding: 5px;
+    margin: 4px;
+    border-radius: 5px;
+    
+    &:hover
+    {
+        background-color: rgb(63, 63, 63);
+    }
+}
+
+.btn1--disabled
+{
+    opacity: 0.4;
+
+    &:hover
+    {
+        background-color: transparent;
+    }
+}
+
+.layout-container
+{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.layout-content
+{
+    flex-grow: 1;
+    overflow-y: scroll;
+}
+
+.layout-bottom
+{
+    padding: 5px;
+    background-color: rgb(61, 61, 61);
+}
+
+.color-gray
+{
+    color: gray;
+}
+
+// scrollbar
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #747474;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
