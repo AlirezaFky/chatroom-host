@@ -1,0 +1,108 @@
+.serverlist-container
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    // align-items: center;
+
+}
+
+.serverlist-container > div
+{
+    // border: 1px solid;
+}
+
+.serverlist-container-top
+{
+    padding: 5px;
+}
+
+.serverlist-container-middle
+{
+    flex-grow: 1;
+    padding: 5px;
+}
+
+.serverlist-container-bottom
+{
+    // position: relative;
+    // bottom: 0;
+}
+
+.serverlist-join-panel
+{
+
+}
+
+.serverlist-server
+{
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    border: 2px solid rgb(44, 44, 44);
+    margin: 5px;
+    padding: 8px;
+    transition: background-color ease-in-out 0.1s;
+    
+    &:hover
+    {
+        background-color: rgb(78, 78, 78);
+        border: 2px solid gray;
+    }
+
+}
+
+.serverlist-server-img
+{
+    border: 2px solid rgb(161, 161, 161);
+    width: 60px;
+    height: 60px;
+    margin: 5px;
+}
+
+.serverlist-server-desc
+{
+    display: flex;
+    flex-direction: column;
+}
+
+.serverlist-img-placeholder
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid gray;
+    height: 60px;
+    width: 60px;
+    margin: 5px;
+}
+
+.serverlist-img-placeholder > strong
+{
+    font-size: 40px;
+}
+
+.serverlist-server--selected
+{
+    background-color: rgb(37, 37, 37);
+    border: 2px solid lightgray;
+}
+
+.serverlist-menu
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px;
+}
+
+.error-text
+{
+    color: red;
+    font-size: 12px;
+}
+
+.margin-5px
+{
+    margin: 5px;
+}
